@@ -30,10 +30,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.8
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
 
 dev_dependencies:
   flutter_test:
@@ -52,6 +51,7 @@ dev_dependencies:
 # The following section is specific to Flutter packages.
 flutter:
   uses-material-design: true
+  generate: true
 
   assets:
     - assets/images/
@@ -60,3 +60,8 @@ flutter:
     - family: Suwannaphum
       fonts:
         - asset: assets/fonts/Suwannaphum-Regular.ttf
+
+l10n:
+  arb-dir: lib/l10n
+  template-arb-file: intl_en.arb   # لازم نفس الاسم بالضبط
+  output-localization-file: app_localizations.dart

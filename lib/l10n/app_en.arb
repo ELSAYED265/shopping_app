@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "Our Products",
+  "hotOffers": "Hot Offers",
+  "fullNameLabel": "Full Name",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Confirm Password",
+  "signUpButton": "Sign Up",
+  "signInButton": "Sign In"
+}

@@ -1,0 +1,11 @@
+{
+  "@@locale": "ar",
+  "appTitle": "منتجاتنا",
+  "hotOffers": "عروض ساخنة",
+  "fullNameLabel": "الاسم الكامل",
+  "emailLabel": "البريد الإلكتروني",
+  "passwordLabel": "كلمة المرور",
+  "confirmPasswordLabel": "تأكيد كلمة المرور",
+  "signUpButton": "إنشاء حساب",
+  "signInButton": "تسجيل الدخول"
+}
